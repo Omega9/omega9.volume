@@ -1,0 +1,8 @@
+{
+  "id": "omega9.volume",
+  "type": "widget",
+  "title": "Volume",
+  "description": "Your sound volume",
+  "version": 1,
+  "released": "2026-12-24"
+}
